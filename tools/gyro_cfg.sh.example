@@ -1,0 +1,8 @@
+setprop debug.gyro.enable 1
+setprop debug.gyro.cut 1
+setprop debug.gyro.k 0.0250
+setprop debug.gyro.axis_pitch 1
+setprop debug.gyro.axis_yaw 0
+setprop debug.gyro.sign_pitch 1
+setprop debug.gyro.sign_yaw -1
+setprop debug.gyro.pat "0 0"
